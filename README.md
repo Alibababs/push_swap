@@ -1,7 +1,5 @@
 # push_swap
 
-*This project has been created as part of the 42 curriculum by pbailly.*
-
 A C program that sorts a list of integers with two stacks and a limited set of moves, using as few moves as possible. It prints the moves to apply. A second program, `checker`, reads them and confirms that the list ends up sorted.
 
 ## Build and run
